@@ -24,8 +24,13 @@
       A library to provide access to local storage in Blazor applications. This is a combined fork of Blazored.SessionStorage and Blazored.LocalStorage which were originally developed by Chris Sainty.
     </Description>
     <PackageReleaseNotes>
+      
+      5.0.1.0 2026-01-02
+      - .NET 10 release
+      
       5.0.0.0 2026-01-02
       - .NET 10 release
+
     </PackageReleaseNotes>
   </PropertyGroup>
 
@@ -34,16 +39,11 @@
   </ItemGroup> 
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="icon.png" Pack="true" PackagePath="\" />
     <None Include="../../README.md" Pack="true" PackagePath="\" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Include="icon.png" Pack="true" PackagePath="\" />
   </ItemGroup>
   
   <ItemGroup>
