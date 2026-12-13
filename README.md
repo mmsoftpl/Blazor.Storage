@@ -15,6 +15,7 @@ This project is licensed under the MIT License - see the license file for detail
 
 ## Changes from the original repositories:
 
+- Updated the .NET framework to a more recent version (.Net11)
 - Updated the .NET framework to a more recent version (.Net10)
 - Updated packages to more recent versions
 - Combined both into one assembly.
