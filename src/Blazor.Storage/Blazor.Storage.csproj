@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <PropertyGroup>
-    <TargetFrameworks>net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <Nullable>enable</Nullable>     
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <IncludeSymbols>true</IncludeSymbols>
@@ -24,10 +24,11 @@
       A library to provide access to local storage in Blazor applications. This is a combined fork of Blazored.SessionStorage and Blazored.LocalStorage which were originally developed by Chris Sainty.
     </Description>
     <PackageReleaseNotes>
-      
-      5.0.1.0 2026-01-02
-      - .NET 10 release
-      
+
+      5.0.1.0 2026-12-13
+      - adding .NET 11 release
+      - .NET 10 vulnerabilities
+
       5.0.0.0 2026-01-02
       - .NET 10 release
 
@@ -36,9 +37,13 @@
 
   <ItemGroup>
     <SupportedPlatform Include="browser" />
-  </ItemGroup> 
+  </ItemGroup>
 
-  <ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.0.1" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
     <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.16" />
   </ItemGroup>
 
